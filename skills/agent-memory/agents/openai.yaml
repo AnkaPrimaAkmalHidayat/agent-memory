@@ -1,0 +1,4 @@
+interface:
+  display_name: "AgentMemory"
+  short_description: "Resume a local handoff and check what changed in Git"
+  default_prompt: "Use $agent-memory to resume the last handoff and check what changed since it was saved."

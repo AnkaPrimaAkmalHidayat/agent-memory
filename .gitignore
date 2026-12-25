@@ -1,0 +1,5 @@
+.agent-memory/
+node_modules/
+.env*
+*.log
+*.zip
